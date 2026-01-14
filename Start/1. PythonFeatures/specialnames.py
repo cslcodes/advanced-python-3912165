@@ -1,7 +1,7 @@
 # Example file for Advanced Python by Joe Marini
 # Using special module names
 
-
+import collections
 # __name__ is the name of the module
 print("Module name:", __name__)
 
@@ -10,3 +10,6 @@ print("File path:", __file__)
 
 # __package__ indicates the package that the module belongs to.
 print("Package:", __package__)
+print(collections.__package__)
+if __name__ == "__main__":
+    print("This code is being run directly")
